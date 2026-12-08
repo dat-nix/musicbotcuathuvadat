@@ -31,4 +31,5 @@ YouTube radio URLs are normalized to the video itself. Spotify and Apple Music l
 ## Audio quality
 
 YouTube playback requests the best available audio-only stream. FFmpeg EQ/compression/normalization filters are off to avoid extra processing; the bot keeps volume control and uses libopus at the voice channel's bitrate. This still requires one encode for Discord voice. Source mastering can make songs differ in loudness, and this configuration intentionally avoids dynamic normalization. The bot logs the selected channel limit at track start. Disable Discord noise suppression/audio processing when listening to music.
+
 # musicbotcuathuvadat
